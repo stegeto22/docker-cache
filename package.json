@@ -25,7 +25,7 @@
     "@actions/core": "3.0.0"
   },
   "devDependencies": {
-    "@cspell/dict-win32": "2.0.10",
+    "@cspell/dict-win32": "2.0.11",
     "@eslint/js": "^9.39.2",
     "@fast-check/jest": "1.8.2",
     "@jest/globals": "30.2.0",
